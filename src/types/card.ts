@@ -1,0 +1,1 @@
+export type { CardSearchResult as Card } from '@/lib/master-strike-data/dist'
